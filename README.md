@@ -182,6 +182,7 @@ For a DIY [NAS][info_nas] you need an [OS][info_operating_system]. Here are some
 - [EasyNAS][os_easynas] - A spare machine in, a managed NAS out.
 - [ESOS][os_esos] - Enterprise Storage OS
 - [fnOS][os_fnos] - New [NAS][info_nas] OS from China, see test [here][os_fnos_test]
+- [FygoOS][os_fygo] - Powerful NAS. Made effortless. There are community and paid versions available.
 - [iStoreOS][os_istoreos] - An operating system for [NAS][info_nas] based on [OptenWRT][os_openwrt]
 - [HexOS][os_hexos] - In cooperation with [TrueNAS][os_truenas], and it's commercial
 - [libreCMC][os_librecmc] - The _libre_ Embedded GNU/Linux Distro<sup>2)</sup>, used on [GnuBee][hw_gnubee]
@@ -220,6 +221,7 @@ For a DIY [NAS][info_nas] you need an [OS][info_operating_system]. Here are some
 [os_esos]: https://www.esos-project.com/
 [os_fnos]: https://www.fnnas.com/
 [os_fnos_test]: https://nascompares.com/review/fnos-beta-review-i-tried-out-a-closed-source-chinese-nas-os-so-you-dont-have-to-feiniu-nas-os/
+[os_fygo]: https://fygonas.com/
 [os_freebsd]: https://www.freebsd.org/
 [os_hexos]: https://hexos.com/
 [os_istoreos]: https://www.istoreos.com/
