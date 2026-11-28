@@ -177,6 +177,7 @@ In case you want to build your own [NAS][info_nas], you can find several instruc
 For a DIY [NAS][info_nas] you need an [OS][info_operating_system]. Here are some potential ones:
 
 - [AMAHI][os_amahi] - Powerful, Simple Homer Server
+- [ArozOS][os_arozos] - Web Desktop System for DIY Network Attached Storage
 - ~~[CasaOS: Your Personal Cloud OS][os_casaos]<sup>1)</sup> - Runs on top of Debian/Ubuntu/Rasperry Pi OS and others~~ Development in favor of [ZimaOS][os_zimaos] stopped.
 - [Cosmos - Escape the cloud][os_cosmos]: A [Docker][info_docker] based [OS][info_operating_system]
 - [EasyNAS][os_easynas] - A spare machine in, a managed NAS out.
@@ -214,6 +215,7 @@ For a DIY [NAS][info_nas] you need an [OS][info_operating_system]. Here are some
 <!-- NAS operating systems -->
 
 [os_amahi]: https://www.amahi.org/
+[os_arozos]: https://os.aroz.org/
 [os_casaos]: https://casaos.io/
 [os_cosmos]: https://cosmos-cloud.io/
 [os_debian]: https://www.debian.org/
